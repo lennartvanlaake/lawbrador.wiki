@@ -1,5 +1,3 @@
-Welcome to the legalthingy wiki!
-
 Goals for meeting mid-december:
 
 Daan -> Check if we match with any of the found funds, work on mission statement text.
